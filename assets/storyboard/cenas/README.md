@@ -6,7 +6,7 @@ As artes finais previstas neste diretório devem ser arquivos PNG verticais, em 
 |---|---|---|---|
 | 1 | Abertura: o direito à saúde e a realidade brasileira | 00:00–00:35 | `cena-01-abertura-direito-a-saude-realidade-brasileira.png` |
 | 2 | Demora nas consultas, exames e cirurgias | 00:35–01:20 | `cena-02-demora-consultas-exames-cirurgias.png` |
-| 3 | Falta de médicos e especialistas | 01:20–02:00 | `cena-03-falta-medicos-especialistas.png` |
+| 3 | Falta de médicos e especialistas | 01:20–02:00 | `cena-03-distribuicao-medicos.png` |
 | 4 | Falta de medicamentos e desperdício de recursos | 02:00–02:45 | `cena-04-falta-medicamentos-desperdicio-recursos.png` |
 | 5 | Atendimento sem dignidade e desrespeito ao cidadão | 02:45–03:25 | `cena-05-atendimento-dignidade-desrespeito-cidadao.png` |
 | 6 | Hospitais superlotados, falta de leitos e equipamentos | 03:25–04:05 | `cena-06-hospitais-superlotados-leitos-equipamentos.png` |

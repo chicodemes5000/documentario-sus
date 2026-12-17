@@ -15,7 +15,7 @@ O storyboard acompanha as dez cenas do [roteiro original](../../roteiro/roteiro-
 |---|---|---|
 | 1 | Abertura: o direito à saúde e a realidade brasileira | `cena-01-abertura-direito-a-saude-realidade-brasileira.png` |
 | 2 | Demora nas consultas, exames e cirurgias | `cena-02-demora-consultas-exames-cirurgias.png` |
-| 3 | Falta de médicos e especialistas | `cena-03-falta-medicos-especialistas.png` |
+| 3 | Falta de médicos e especialistas | `cena-03-distribuicao-medicos.png` |
 | 4 | Falta de medicamentos e desperdício de recursos | `cena-04-falta-medicamentos-desperdicio-recursos.png` |
 | 5 | Atendimento sem dignidade e desrespeito ao cidadão | `cena-05-atendimento-dignidade-desrespeito-cidadao.png` |
 | 6 | Hospitais superlotados, falta de leitos e equipamentos | `cena-06-hospitais-superlotados-leitos-equipamentos.png` |
