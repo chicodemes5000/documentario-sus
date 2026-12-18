@@ -72,7 +72,7 @@ Os seis pares de valores e anos abaixo foram conferidos na fonte primária. São
 
 ## Indicadores da auditoria localizada em Fortaleza
 
-O roteiro atribui estes achados a uma auditoria do TCU sobre assistência a pacientes com suspeita de infarto em Fortaleza, Ceará. O relatório específico, sua URL e período não estão identificados nos arquivos do repositório; não foi possível confirmar os valores nem o limite de tempo.
+O roteiro atribui estes achados a uma auditoria do TCU sobre assistência a pacientes com suspeita de infarto em Fortaleza, Ceará. A referência documental é o Acórdão 1147/2026-TCU-Plenário, Processo TC 008.409/2025-0. Para o indicador do Hospital de Messejana, a tabela detalhada e a conclusão textual do acórdão devem ser lidas em conjunto, observando a inconsistência registrada abaixo.
 
 ### Auditoria do SAMU em Fortaleza — atendimento e transporte em casos de infarto
 - **Valores e período:** entre julho e setembro de 2025, 87% dos pacientes com dor torácica ou suspeita de infarto não foram atendidos e transportados pelo SAMU dentro de 60 minutos; o tempo médio de transporte em Fortaleza foi de 127,6 minutos; 12,8% chegaram ao hospital de referência em até 60 minutos.
@@ -83,11 +83,12 @@ O roteiro atribui estes achados a uma auditoria do TCU sobre assistência a paci
 - **Texto recomendado:** “Na auditoria do TCU sobre a jornada de pacientes com dor torácica ou suspeita de infarto em Fortaleza, entre julho e setembro de 2025, 87% não foram atendidos e transportados pelo SAMU dentro do critério operacional de 60 minutos. O tempo médio de transporte foi de 127,6 minutos e 12,8% chegaram ao hospital de referência em até 60 minutos. Esses resultados são específicos de Fortaleza.”
 
 ### Hospital de Messejana — meta porta-balão de até 90 minutos
+- **Registro documental confirmado — Hospital de Messejana, Fortaleza:** 42,3% dos 52 casos válidos de IAM com supra de ST atingiram a meta de tempo porta-balão de até 90 minutos, em agosto de 2025. **Fonte:** Acórdão 1147/2026-TCU-Plenário, Processo TC 008.409/2025-0, tabela “Tempo porta-balão da angioplastia de pacientes que tiveram IAM com supra em agosto de 2025”. **Ressalva:** a conclusão textual do acórdão contém atribuição inconsistente de 34,4%, percentual referente a indicador distinto da Santa Casa de Belo Horizonte.
 - **Valor e período:** em agosto de 2025, 42,3% dos 52 casos válidos de IAM com supradesnivelamento do segmento ST (IAM com supra), submetidos à angioplastia primária no Hospital de Messejana, em Fortaleza, atingiram a meta de tempo porta-balão de até 90 minutos.
-- **Fonte primária:** Tribunal de Contas da União, auditoria da jornada do paciente com Infarto Agudo do Miocárdio, Acórdão 1147/2026-TCU-Plenário, Processo TC 008.409/2025-0.
+- **Fonte primária:** Tribunal de Contas da União, Acórdão 1147/2026-TCU-Plenário, Processo TC 008.409/2025-0, tabela “Tempo porta-balão da angioplastia de pacientes que tiveram IAM com supra em agosto de 2025”.
 - **Abrangência:** recorte local no Hospital de Messejana, Fortaleza, Ceará.
 - **Situação:** CONFIRMADO DOCUMENTALMENTE.
-- **Divergência esclarecida:** o percentual de 34,4% não corresponde ao Hospital de Messejana nem à meta porta-balão de 90 minutos. Ele se refere a outro indicador da Santa Casa de Belo Horizonte, relativo a casos de IAM residual que ultrapassaram 72 horas para reperfusão.
+- **Inconsistência textual do acórdão:** sua conclusão atribui 34,4% ao Hospital de Messejana, mas a tabela detalhada identifica 42,3% para essa unidade. O percentual de 34,4% refere-se a outro indicador, de casos de outro grupo de pacientes da Santa Casa de Belo Horizonte que ultrapassaram 72 horas para reperfusão; não deve ser atribuído ao Hospital de Messejana.
 - **Ressalvas:** o resultado refere-se exclusivamente aos 52 casos válidos de IAM com supra submetidos à angioplastia primária no Hospital de Messejana em agosto de 2025 e não deve ser generalizado para todos os atendimentos ou para outros hospitais.
 - **Texto recomendado:** “No Hospital de Messejana, em Fortaleza, 42,3% dos 52 casos válidos de IAM com supradesnivelamento do segmento ST submetidos à angioplastia primária em agosto de 2025 atingiram a meta porta-balão de até 90 minutos.”
 
@@ -117,5 +118,5 @@ O roteiro atribui estes achados a uma auditoria do TCU sobre assistência a paci
 2. Conferir no relatório FMUSP/AMB os cinco valores regionais, sua definição e base populacional.
 3. Localizar no Acórdão 956/2024 a cifra, a natureza do valor e o período de vencimento.
 4. Conferir no relatório Vital Strategies/Umane os percentuais 46,9% e 39,2%, perguntas, denominadores e amostragem.
-5. Localizar o relatório de auditoria específico de Fortaleza para 87%, 42,3% e as metas de 60/90 minutos.
+5. Para a auditoria de Fortaleza, manter a referência ao Acórdão 1147/2026-TCU-Plenário (Processo TC 008.409/2025-0), citar a tabela detalhada do Hospital de Messejana e registrar os localizadores primários específicos dos indicadores do SAMU (87%, 127,6 minutos e 12,8%).
 6. Localizar a documentação dos indicadores de RNDS (2024) e regulação municipal (2024), confirmando seus denominadores e definições.
